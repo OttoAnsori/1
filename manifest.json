@@ -1,0 +1,16 @@
+{
+  "name": "Sistem Pelaporan Dinsos",
+  "short_name": "Sistem Dinsos",
+  "description": "Aplikasi Pelaporan Dinsos Kabupaten Cilacap",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#343a40",
+  "icons": [
+    {
+      "src": "iiysni0g.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
